@@ -1,4 +1,4 @@
-# Aurora-Custom
+# Aurora-Clown-Subclass
 
 Custom homebrew content for [Aurora Builder by Bas Driessen](https://aurorabuilder.com/) (the 5e Character Builder).
 
