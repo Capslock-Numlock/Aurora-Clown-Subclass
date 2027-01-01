@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Clown (2024 rules)</name>
+		<description>The Clown, a Fighter subclass for the 2024 rules. A slapstick battlefield controller who blinds, trips and heckles enemies with a pool of Gag Dice.</description>
+		<author url="https://github.com/Capslock-Numlock/Aurora-Custom">Capslock</author>
+		<update version="2.0.0">
+			<file name="fighter-clown-2024.xml" url="https://raw.githubusercontent.com/Capslock-Numlock/Aurora-Custom/main/fighter-clown-2024.xml" />
+		</update>
+	</info>
+
+	<!-- For Fighters built with the 2024 Player’s Handbook. Fighters of the 2014 rules use fighter-clown.xml. -->
+	<element name="Clown" type="Archetype" source="Homebrew" id="ID_HOMEBREW_2024_ARCHETYPE_FIGHTER_CLOWN">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Win the Fight, Then Take a Bow</p>
+			<p>Anyone can learn to swing a sword. It takes real discipline to swing one in oversized shoes, slip on a banana peel, and land the blow exactly where you meant to. Clowns are Fighters who know that an enemy who is confused, embarrassed or covered in custard is already losing.</p>
+			<p class="indent">Do not mistake the red nose for weakness. Behind every pratfall is a veteran who controls the whole battlefield: who stands, who falls, who can see, and who gets the last laugh.</p>
+			<h5>Clown Personas</h5>
+			<table>
+				<thead>
+					<tr><td>d6</td><td>Persona</td><td>Your Act</td></tr>
+				</thead>
+				<tr><td>1</td><td>The Auguste</td><td>Everything you touch goes wrong. On purpose.</td></tr>
+				<tr><td>2</td><td>The Whiteface</td><td>Elegant, bossy, and never the one wearing the pie.</td></tr>
+				<tr><td>3</td><td>The Tramp</td><td>Sad eyes, empty pockets, perfect timing.</td></tr>
+				<tr><td>4</td><td>The Jester</td><td>Bells, rhymes, and the truths nobody else dares to say.</td></tr>
+				<tr><td>5</td><td>The Mime</td><td>You have not said a word since the incident.</td></tr>
+				<tr><td>6</td><td>The Rodeo Clown</td><td>Everybody runs from the monster. You run at it, waving.</td></tr>
+			</table>
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_SCHTICK" />
+			<div element="ID_HOMEBREW_2024_FEATURE_BAG_OF_GAGS" />
+			<div element="ID_HOMEBREW_2024_FEATURE_PIE_BOMB" />
+			<div element="ID_HOMEBREW_2024_FEATURE_BOUNCY_SHOES" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CONFETTI_BLAST" />
+			<div element="ID_HOMEBREW_2024_FEATURE_HONK_HONK" />
+			<div element="ID_HOMEBREW_2024_FEATURE_GRAND_FINALE" />
+			<h3>Gag Options</h3>
+			<p>The gags are presented here in alphabetical order.</p>
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_BANANA_PEEL" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_CLOWN_CAR" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_ENDLESS_HANDKERCHIEF" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_HECKLE" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_JOY_BUZZER" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_MIMES_WALL" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_PRATFALL" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_RUBBER_CHICKEN" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_SQUIRTING_FLOWER" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_TAKE_A_BOW" />
+			<div element="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_WHOOPEE_CUSHION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_HOMEBREW_2024_FEATURE_CLOWN_SCHTICK" level="3" />
+			<grant type="Archetype Feature" id="ID_HOMEBREW_2024_FEATURE_BAG_OF_GAGS" level="3" />
+			<grant type="Archetype Feature" id="ID_HOMEBREW_2024_FEATURE_PIE_BOMB" level="3" />
+			<grant type="Archetype Feature" id="ID_HOMEBREW_2024_FEATURE_BOUNCY_SHOES" level="7" />
+			<grant type="Archetype Feature" id="ID_HOMEBREW_2024_FEATURE_CONFETTI_BLAST" level="10" />
+			<grant type="Archetype Feature" id="ID_HOMEBREW_2024_FEATURE_HONK_HONK" level="15" />
+			<grant type="Archetype Feature" id="ID_HOMEBREW_2024_FEATURE_GRAND_FINALE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Clown Schtick" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_SCHTICK">
+		<description>
+			<p>You gain proficiency in the Performance skill and in one of the following skills of your choice: Acrobatics, Deception, or Sleight of Hand.</p>
+			<p class="indent">Your act opens doors that threats and flattery can’t. Whenever you make a Charisma (Intimidation or Persuasion) check, you can make a Charisma (Performance) check instead.</p>
+			<p class="indent">You can also pull small, harmless props out of nowhere, such as a red nose, a paper flower or a squeaky toy. They are worth nothing and vanish after 1 minute.</p>
+		</description>
+		<sheet alt="Clown Schtick">
+			<description>You can make a Charisma (Performance) check in place of any Charisma (Intimidation) or Charisma (Persuasion) check. You can produce small, harmless props that vanish after 1 minute.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<select type="Proficiency" name="Skill Proficiency (Clown Schtick)" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bag of Gags" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_BAG_OF_GAGS">
+		<description>
+			<p>You learn gags: battlefield jokes fueled by special dice called Gag Dice.</p>
+			<p class="indent"><strong><em>Gags.</em></strong> You know the Pie Bomb gag and two other gags of your choice from the “Gag Options” section later in this subclass’s description. You learn one more gag of your choice when you reach Fighter levels 7, 10, 15, and 18. Whenever you learn a new gag, you can also replace one gag you chose with a different one. You can use only one gag per attack.</p>
+			<p class="indent"><strong><em>Gag Dice.</em></strong> The table below shows how many Gag Dice you have and their size. A Gag Die is expended when you use it. You regain all expended Gag Dice when you finish a Short or Long Rest.</p>
+			<table>
+				<thead>
+					<tr><td>Fighter Level</td><td>Gag Dice</td><td>Gags Known</td></tr>
+				</thead>
+				<tr><td>3</td><td>4d6</td><td>Pie Bomb + 2</td></tr>
+				<tr><td>7</td><td>5d6</td><td>Pie Bomb + 3</td></tr>
+				<tr><td>10</td><td>5d8</td><td>Pie Bomb + 4</td></tr>
+				<tr><td>15</td><td>6d8</td><td>Pie Bomb + 5</td></tr>
+				<tr><td>18</td><td>6d10</td><td>Pie Bomb + 6</td></tr>
+			</table>
+			<p class="indent"><strong><em>Gag Modifier and Saving Throws.</em></strong> Your gag modifier is your Strength, Dexterity, or Charisma modifier (your choice). When one of your Clown features calls for a saving throw, the DC equals 8 plus your gag modifier and Proficiency Bonus.</p>
+		</description>
+		<sheet alt="Bag of Gags" usage="{{clown gags:dice amount}}d{{clown gags:dice size}}/Short Rest">
+			<description>Gag DC {{clown gags:dc}}, gag modifier {{clown gags:modifier}}. You can use only one gag per attack.</description>
+		</sheet>
+		<rules>
+			<stat name="clown gags:dice amount" value="4" bonus="base" />
+			<stat name="clown gags:dice amount" value="5" bonus="base" level="7" />
+			<stat name="clown gags:dice amount" value="6" bonus="base" level="15" />
+			<stat name="clown gags:dice size" value="6" bonus="base" />
+			<stat name="clown gags:dice size" value="8" bonus="base" level="10" />
+			<stat name="clown gags:dice size" value="10" bonus="base" level="18" />
+			<stat name="clown gags:modifier" value="strength:modifier" bonus="ability" />
+			<stat name="clown gags:modifier" value="dexterity:modifier" bonus="ability" />
+			<stat name="clown gags:modifier" value="charisma:modifier" bonus="ability" />
+			<stat name="clown gags:dc" value="8" bonus="base" />
+			<stat name="clown gags:dc" value="proficiency" bonus="proficiency" />
+			<stat name="clown gags:dc" value="clown gags:modifier" bonus="ability" />
+			<select type="Archetype Feature" name="Gag (Clown 3)" supports="Clown Gag 2024" number="2" level="3" />
+			<select type="Archetype Feature" name="Gag (Clown 7)" supports="Clown Gag 2024" level="7" />
+			<select type="Archetype Feature" name="Gag (Clown 10)" supports="Clown Gag 2024" level="10" />
+			<select type="Archetype Feature" name="Gag (Clown 15)" supports="Clown Gag 2024" level="15" />
+			<select type="Archetype Feature" name="Gag (Clown 18)" supports="Clown Gag 2024" level="18" />
+		</rules>
+	</element>
+
+	<element name="Pie Bomb" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_PIE_BOMB">
+		<description>
+			<p>When you take the Attack action on your turn, you can replace one of your attacks with a thrown pie. Expend one Gag Die and choose a creature you can see within 30 feet of yourself. That creature and each creature within 5 feet of it make a Dexterity saving throw. On a failed save, a creature takes Bludgeoning damage equal to the number rolled on the Gag Die plus your gag modifier, and the creature you chose also has the Blinded condition (custard) until the start of your next turn.</p>
+		</description>
+		<sheet usage="Gag Die">
+			<description>Replace one attack of your Attack action. A creature within 30 ft. and each creature within 5 ft. of it: DC {{clown gags:dc}} Dex save or 1d{{clown gags:dice size}}+{{clown gags:modifier}} Bludgeoning damage. The chosen creature is also Blinded until the start of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Bouncy Shoes" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_BOUNCY_SHOES">
+		<description>
+			<p>Your ridiculous shoes earn their keep. Your Long Jump and High Jump distances are tripled. You take no damage from falls of 60 feet or less, and you always land on your feet unless you would rather not.</p>
+			<p class="indent"><strong><em>Boing!</em></strong> As a Bonus Action, you can spring up to 15 feet in any direction, including upward. This jump costs no movement and doesn’t provoke Opportunity Attacks. If you land within 5 feet of a Large or smaller creature, you can force it to succeed on a Strength saving throw or have the Prone condition.</p>
+		</description>
+		<sheet alt="Bouncy Shoes" action="Bonus Action">
+			<description>Spring up to 15 ft. in any direction without spending movement or provoking Opportunity Attacks. If you land within 5 ft. of a Large or smaller creature: DC {{clown gags:dc}} Str save or it falls Prone. Your jump distances are tripled and you take no damage from falls of 60 ft. or less.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Confetti Blast" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CONFETTI_BLAST">
+		<description>
+			<p>As a Magic action, you set off a blast of glittering confetti. Each creature of your choice in a 20-foot Emanation originating from you that can see you must succeed on a Wisdom saving throw or have the Charmed condition for 1 minute or until it takes damage. A creature Charmed in this way finds you harmlessly entertaining: it has Disadvantage on attack rolls and can’t take Reactions. It repeats the save at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p class="indent">The applause lifts your friends. You and each ally in the Emanation can end one effect causing the creature to have the Charmed or Frightened condition, and each gains Temporary Hit Points equal to one roll of your Gag Die plus your gag modifier. This roll doesn’t expend a die.</p>
+			<p class="indent">Once you use this feature, you can’t use it again until you finish a Long Rest unless you expend two Gag Dice (no action required) to restore your use of it.</p>
+		</description>
+		<sheet alt="Confetti Blast" action="Action" usage="1/Long Rest">
+			<description>Creatures of your choice within 20 ft. that can see you: DC {{clown gags:dc}} Wis save or Charmed for 1 minute (ends on damage; new save each turn). While charmed they have Disadvantage on attack rolls and can’t take Reactions. You and allies within 20 ft. each gain 1d{{clown gags:dice size}}+{{clown gags:modifier}} Temporary Hit Points and can end one charmed or frightened effect. Two Gag Dice restore the use.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Honk Honk" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_HONK_HONK">
+		<description>
+			<p>Nobody can think straight near your horn. Unless you have the Incapacitated condition, creatures of your choice within 30 feet of you that can hear you have Disadvantage on saving throws they make to maintain Concentration.</p>
+			<p class="indent">In addition, when a creature within 30 feet of yourself that can hear you casts a spell, you can take a Reaction to honk. The creature must succeed on a Constitution saving throw or the spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If that spell was cast with a spell slot, the slot isn’t expended.</p>
+			<p class="indent">Once you take this Reaction, you can’t do so again until you finish a Short or Long Rest unless you expend two Gag Dice (no action required) to restore your use of it.</p>
+		</description>
+		<sheet alt="Honk Honk" action="Reaction" usage="1/Short Rest">
+			<description>When a creature within 30 ft. that can hear you casts a spell: DC {{clown gags:dc}} Con save or the spell fails. Two Gag Dice restore the use. Creatures of your choice within 30 ft. that can hear you have Disadvantage on Concentration saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Grand Finale" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_GRAND_FINALE">
+		<description>
+			<p>Your act is legendary.</p>
+			<p class="indent"><strong><em>Running Gag.</em></strong> Once per turn, when you use a gag, you can roll 1d6 and use the number rolled instead of expending a Gag Die.</p>
+			<p class="indent"><strong><em>The Show Must Go On.</em></strong> When you are reduced to 0 Hit Points but not killed outright, you can reveal that it was all part of the act. Your Hit Points instead change to a number equal to your Fighter level, you can end the Prone condition on yourself, and you can immediately use Pie Bomb without replacing an attack or expending a Gag Die. Once you use this benefit, you can’t use it again until you finish a Long Rest.</p>
+		</description>
+		<sheet alt="Grand Finale" usage="1/Long Rest">
+			<description>The Show Must Go On: when you drop to 0 Hit Points, you have {{level:fighter}} instead, can stand up, and can throw a free Pie Bomb. Running Gag: once per turn, roll 1d6 for a gag instead of expending a Gag Die.</description>
+		</sheet>
+	</element>
+
+	<!-- Gags -->
+	<element name="Banana Peel" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_BANANA_PEEL">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When a creature you can see within 30 feet of yourself moves along the ground, you can take a Reaction and expend one Gag Die to slide a banana peel under its foot. The creature must succeed on a Dexterity saving throw or take Bludgeoning damage equal to the number rolled and have the Prone condition, whatever its size. The bigger they are, the harder they fall: a Huge or larger creature takes twice the number rolled.</p>
+		</description>
+		<sheet action="Reaction" usage="Gag Die">
+			<description>When a creature within 30 ft. moves along the ground: DC {{clown gags:dc}} Dex save or 1d{{clown gags:dice size}} Bludgeoning damage (doubled if Huge or larger) and it is Prone. Any size.</description>
+		</sheet>
+	</element>
+	<element name="Clown Car" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_CLOWN_CAR">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>As a Bonus Action, you can expend one Gag Die to cram yourself and up to two willing creatures within 5 feet of yourself into a very small, mostly imaginary carriage. Each of you can immediately move a number of feet up to 5 times the number rolled. This movement doesn’t provoke Opportunity Attacks, and your passengers must end it within 5 feet of you. Creatures that have the Incapacitated condition can’t be passengers.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Gag Die">
+			<description>You and up to two willing creatures within 5 ft. each move up to 5 x 1d{{clown gags:dice size}} ft. without provoking Opportunity Attacks. Passengers must end within 5 ft. of you.</description>
+		</sheet>
+	</element>
+	<element name="Endless Handkerchief" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_ENDLESS_HANDKERCHIEF">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>As a Bonus Action, you can expend one Gag Die to fling a string of knotted handkerchiefs at a Large or smaller creature you can see within 30 feet of yourself. You pull it straight toward you a number of feet up to 5 times the number rolled. An unwilling creature that succeeds on a Strength saving throw isn’t pulled.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Gag Die">
+			<description>Pull a Large or smaller creature within 30 ft. up to 5 x 1d{{clown gags:dice size}} ft. straight toward you. If unwilling, it resists with a DC {{clown gags:dc}} Str save.</description>
+		</sheet>
+	</element>
+	<element name="Heckle" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_HECKLE">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When a creature within 60 feet of yourself that can see or hear you misses with an attack roll or fails a saving throw, you can take a Reaction and expend one Gag Die to point it out to everybody. The creature takes Psychic damage equal to the number rolled plus your gag modifier, and it has Disadvantage on the next attack roll it makes before the end of its next turn.</p>
+		</description>
+		<sheet action="Reaction" usage="Gag Die">
+			<description>When a creature within 60 ft. misses an attack or fails a save, it takes 1d{{clown gags:dice size}}+{{clown gags:modifier}} Psychic damage and has Disadvantage on its next attack roll before the end of its next turn.</description>
+		</sheet>
+	</element>
+	<element name="Joy Buzzer" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_JOY_BUZZER">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When you hit a creature with a melee attack roll, you can expend one Gag Die to shake its hand. The creature takes extra Lightning damage equal to the number rolled, and it must succeed on a Constitution saving throw or drop one object of your choice that it is holding. The object lands in its space.</p>
+		</description>
+		<sheet usage="Gag Die">
+			<description>When you hit with a melee attack: +1d{{clown gags:dice size}} Lightning damage, and the target drops one held object of your choice unless it succeeds on a DC {{clown gags:dc}} Con save.</description>
+		</sheet>
+	</element>
+	<element name="Mime’s Wall" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_MIMES_WALL">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>As a Bonus Action, you can expend one Gag Die to lean on a wall that isn’t there. You gain Temporary Hit Points equal to the number rolled plus your gag modifier. Until the start of your next turn, you and your allies within 5 feet of you have Half Cover.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Gag Die">
+			<description>Gain 1d{{clown gags:dice size}}+{{clown gags:modifier}} Temporary Hit Points. Until the start of your next turn, you and allies within 5 ft. of you have Half Cover (+2 AC and Dex saves).</description>
+		</sheet>
+	</element>
+	<element name="Pratfall" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_PRATFALL">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When you are hit by an attack roll, you can take a Reaction and expend one Gag Die to tumble with the blow. Reduce the damage by the number rolled plus your gag modifier. You can then move up to 10 feet without provoking Opportunity Attacks.</p>
+		</description>
+		<sheet action="Reaction" usage="Gag Die">
+			<description>When an attack hits you, reduce its damage by 1d{{clown gags:dice size}}+{{clown gags:modifier}}. You can then move up to 10 ft. without provoking Opportunity Attacks.</description>
+		</sheet>
+	</element>
+	<element name="Rubber Chicken" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_RUBBER_CHICKEN">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When you hit a creature with a melee attack roll, you can expend one Gag Die to follow up with a rubber chicken. The creature takes extra Bludgeoning damage equal to the number rolled, and it must succeed on a Wisdom saving throw or be too baffled to take Reactions and have Disadvantage on the next attack roll it makes, both until the start of your next turn.</p>
+		</description>
+		<sheet usage="Gag Die">
+			<description>When you hit with a melee attack: +1d{{clown gags:dice size}} Bludgeoning damage, and DC {{clown gags:dc}} Wis save or the target can’t take Reactions and has Disadvantage on its next attack roll, until the start of your next turn.</description>
+		</sheet>
+	</element>
+	<element name="Squirting Flower" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_SQUIRTING_FLOWER">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When a creature you can see within 15 feet of yourself makes an attack roll, you can take a Reaction and expend one Gag Die to spray it in the eyes. Subtract the number rolled from the attack roll. You can wait until after the creature rolls, but must decide before you know whether the attack hits.</p>
+		</description>
+		<sheet action="Reaction" usage="Gag Die">
+			<description>When a creature within 15 ft. makes an attack roll against anyone, subtract 1d{{clown gags:dice size}} from the roll (decide before you know whether it hits).</description>
+		</sheet>
+	</element>
+	<element name="Take a Bow" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_TAKE_A_BOW">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When you score a Critical Hit or reduce a hostile creature to 0 Hit Points, you can expend one Gag Die to bow to your audience (no action required). You and up to three creatures of your choice within 30 feet of yourself gain Temporary Hit Points equal to the number rolled plus your gag modifier.</p>
+		</description>
+		<sheet usage="Gag Die">
+			<description>When you score a Critical Hit or drop a hostile creature to 0 Hit Points, you and up to three creatures within 30 ft. gain 1d{{clown gags:dice size}}+{{clown gags:modifier}} Temporary Hit Points.</description>
+		</sheet>
+	</element>
+	<element name="Whoopee Cushion" type="Archetype Feature" source="Homebrew" id="ID_HOMEBREW_2024_FEATURE_CLOWN_GAG_WHOOPEE_CUSHION">
+		<supports>Clown Gag 2024</supports>
+		<description>
+			<p>When a creature you can see within 30 feet of yourself makes an ability check, you can take a Reaction and expend one Gag Die to ruin the moment. Subtract the number rolled from the check. You can wait until after the creature rolls, but must decide before you know whether the check succeeds. If it fails, everyone within 60 feet heard why.</p>
+		</description>
+		<sheet action="Reaction" usage="Gag Die">
+			<description>When a creature within 30 ft. makes an ability check, subtract 1d{{clown gags:dice size}} from the roll (decide before you know whether it succeeds).</description>
+		</sheet>
+	</element>
+</elements>
